@@ -1,0 +1,5 @@
+{
+  "name": "cyber-check-for-ss",
+  "owner": { "name": "zxclushii" },
+  "plugins": [{ "name": "cyber-check", "source": "./" }]
+}
